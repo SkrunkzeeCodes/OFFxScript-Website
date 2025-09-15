@@ -1,0 +1,373 @@
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    box-sizing: border-box;
+    background-size: cover;      
+    background-repeat: no-repeat;  
+    background-position: center; 
+    background-position: absolute; 
+}
+
+
+h1{
+    color: rgb(0, 0, 0);
+    font-size: 100px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+
+ol{
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+
+ul{
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}    
+
+
+#Logo img  {
+    background-color: rgb(255, 255, 255);
+    width: 130px;
+    height: 130px;
+    margin-left: 1px;
+    margin-top: 1px;
+    display: flex;
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#Header {
+    display: flex;
+    flex-direction: row;      /* Horizontal layout */
+    align-items: center;      /* Vertically center items */
+    gap: 20px;                /* Space between items */
+    position: relative;
+    width: 100%;
+    height: 180px;
+    background-color: rgb(0, 0, 0);
+    margin: 0;
+    border-radius: 0;
+    padding: 0 40px;          /* Optional: horizontal padding */
+    z-index: 1;
+}
+
+
+#Text1 {
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+
+#Text2 {
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: italic;
+    margin-top: -20px;
+    margin-left: 20px;
+}
+
+
+#Sub {
+    position: relative;
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 20px;
+    margin-left: 5px;   
+}
+
+
+.bordered {
+    border-collapse: collapse;
+    width: 80%;            /* Adjust width as needed */
+    color: black;
+    margin: 0 auto;             /* Align to the left */
+    box-sizing: border-box;
+    background: #fff;
+    border: 3px solid #333;
+}
+
+
+.bordered td, .bordered th {
+    border: 3px solid #333;
+    padding: 16px 24px;    /* More padding for divider feel */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 17px;
+}
+
+
+#Profile {
+    display: flex;
+    flex-direction: column;    /* Vertical layout */
+    align-items: center;       /* Center items horizontally */
+    gap: 20px;                 /* Space between items */
+    position: relative;
+    width: 100%;
+    height: auto;      
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+    border-radius: 0;
+    padding: 40px;
+    z-index: 1;
+} 
+
+
+#sub2 {
+    position: auto;
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 20px;
+    margin-left: 30px
+}
+
+
+#P1 {
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 20px;
+    margin-left: 30px;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+
+#P2 {
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 20px;
+    margin-left: 30px;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+
+#linktext {
+    color: rgb(0, 0, 0);
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 20px;       
+    margin-left: 30px;
+}
+
+
+#picturetitle{
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 20px;       
+    margin-left: 30px;
+}
+
+
+#intro {
+    margin-top: 20px;
+    margin-left: 30px;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+
+#List {
+    margin-top: 20px;
+    margin-left: 30px;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+
+#AAira {
+    background-color: rgb(230, 230, 230);
+    padding: 40px;
+    border-radius: 0;
+    width: 100%;
+    margin: 0;
+    z-index: 1;
+    border-radius: 8px;
+}
+
+
+#AAira .title {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 2em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+#AAira .image-grid {
+    display: grid;
+    grid-template-columns: repeat(4, auto); /* 4 columns, auto width */
+    gap: 20px;
+    width: 100%;
+    justify-content: start; /* Align grid to the left */
+}
+
+
+#AAira .image-grid img {
+    width: auto;        /* Keep original width */
+    height: auto;       /* Keep original height */
+    max-width: 100%;    /* Prevent overflow */
+    display: block;
+    border-radius: 10px;
+}
+
+
+#Endtext {
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 20px;       
+    margin-left: 30px;
+}
+
+
+#Htext {
+    background-color: rgb(255, 0, 0);
+    font-weight: bold;
+}
+
+
+#quote {
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 20px;       
+    margin-left: 30px;
+    font-style: italic;
+}
+
+
+#Footer {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    text-align: left;
+    padding: 10px 20px;      /* Adds space inside the div */
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    height: 200px;       /* Fixed height */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    margin-top: 20px; 
+    margin-bottom: 20px;      
+    z-index: 1;
+    margin-left: 20px;
+    border-radius: 8px;     /* Rounds the corners */
+}
+
+
+hr {
+    width: 100%;           /* makes the line shorter */
+    margin-left: 15px;    /* space from the left */
+    border: none;
+    border-top: 2px solid #333;
+}
+
+
+#footerheader {
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    margin-bottom: 10px;   /* Space below the header */
+    color: rgb(255, 255, 255);
+}
+
+
+#Ctext { 
+    color: red;
+    font-style: italic;
+}
+
+#Fcontainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0;
+}
+
+#miniForm {
+    background: #fafafa;
+    border: 2px solid #333;
+    border-radius: 16px;
+    padding: 32px 24px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+    width: 100%;
+    max-width: 420px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#miniForm h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 2em;
+}
+
+#miniForm label {
+    font-weight: bold;
+    margin-top: 12px;
+    display: block;
+}
+
+#miniForm input,
+#miniForm textarea,
+#miniForm select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border: 1.5px solid #aaa;
+    border-radius: 6px;
+    font-size: 1em;
+    font-family: inherit;
+    background: #fff;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+#miniForm input:focus,
+#miniForm textarea:focus,
+#miniForm select:focus {
+    border-color: #333;
+    outline: none;
+}
+
+#miniForm button {
+    width: 100%;
+    padding: 12px;
+    background: #333;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#miniForm button:hover {
+    background: #555;
+}
+
+#End {
+    margin-left: 30px;
+}
